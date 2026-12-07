@@ -16,7 +16,7 @@
   Для начала клонируйте репозиторий:
   
   ```bash
-  git clone https://github.com/yourusername/dobro_rf_testovoe.git
+  git clone https://github.com/ds-ru/dobro_rf_testovoe.git
   cd dobro_rf_testovoe
   ```
 2. Установка зависимостей
